@@ -13,9 +13,9 @@
     "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "mongodb": "^7.9.1",
+    "mongodb": "^7.10.0",
     "nanoid": "^6.0.2",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
